@@ -2028,7 +2028,7 @@ function renderTreeNode(node, depth=0, parentPath=''){
   const childrenHtml=hasKids?`<div class="node-children" id="ch-${id}">${kidsHtml}</div>`:'';
 
   return `<div class="${wrapCls}" id="${id}" ${sa}>
-    <div class="node-row" data-action="tree-row" data-mid="${metaId}" ${hasKids?`data-toggle="ch-${id}" data-chev="cv-${id}"`:''}>
+    <div class="node-row" data-action="tree-row" data-mid="${mid}" ${hasKids?`data-toggle="ch-${id}" data-chev="cv-${id}"`:''}>
       ${chevron}${icon}${kwBadge(ln)}${nameHtml}${typBadge}${ocBadge}${useBadge}${defBadge}${docHtml}
     </div>
     ${childrenHtml}
